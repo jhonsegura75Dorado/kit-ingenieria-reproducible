@@ -1,0 +1,19 @@
+[project]
+name = "kit-ingenieria-reproducible"
+version = "0.1.0"
+description = "Plantilla reproducible de ingeniería para proyectos Python, datos y ML"
+readme = "README.md"
+authors = [
+    { name = "Jhon Segura", email = "jhonsegura2506@gmail.com" }
+]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "pydantic>=2.13.4",
+]
+
+[project.scripts]
+kit-ingenieria-reproducible = "kit_ingenieria_reproducible:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
