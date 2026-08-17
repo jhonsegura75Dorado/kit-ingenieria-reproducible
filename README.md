@@ -1,0 +1,1 @@
+[![Quality Gate](https://github.com/jhonsegura75Dorado/kit-ingenieria-reproducible/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/jhonsegura75Dorado/kit-ingenieria-reproducible/actions/workflows/ci.yml)
