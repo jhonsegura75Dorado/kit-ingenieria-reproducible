@@ -1,5 +1,14 @@
 # Kit de ingeniería reproducible
 
+## Architecture decision
+
+The project uses a modular monolith with incremental ports and adapters. Business rules remain independent from command-line interfaces and infrastructure.
+
+- [ADR-001: Initial architecture](docs/adr/ADR-001-initial-architecture.md)
+- [C4 system context](docs/architecture/context.md)
+
+Runtime configuration is loaded from environment variables. Real secrets must never be committed to the repository.
+
 [![Quality Gate][ci-badge]][ci-workflow]
 
 Plantilla reproducible para proyectos de ingeniería Python, datos y machine learning.

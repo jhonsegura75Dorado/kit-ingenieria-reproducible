@@ -1,7 +1,7 @@
 import pytest
 
 from kit_ingenieria_reproducible import main
-from kit_ingenieria_reproducible.metrics import calculate_approval_rate
+from kit_ingenieria_reproducible.domain.metrics import calculate_approval_rate
 
 
 @pytest.mark.parametrize(
